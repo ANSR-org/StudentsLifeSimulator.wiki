@@ -1,0 +1,3 @@
+- Registrations
+- Admission (choosing specialty)
+- Choose hostel
